@@ -1,0 +1,113 @@
+/* 1. Reset solicitado */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    background-color: #f0f2f5;
+    color: #333;
+}
+
+/* Navegación Funcional */
+nav {
+    background-color: #2c3e50;
+    padding: 1rem;
+    position: sticky;
+    top: 0;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+}
+
+nav ul li { margin: 0 20px; }
+
+nav ul li a {
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.3s;
+}
+
+nav ul li a:hover { color: #3498db; }
+
+/* Gradiente en encabezado con ID */
+#main-header {
+    background: linear-gradient(135deg, #2c3e50 0%, #3498db 100%);
+    color: white;
+    padding: 40px;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+/* Colores hexadecimales para h1 y h2 */
+h1 { color: #ffffff; margin-bottom: 10px; }
+h2 { color: #2c3e50; border-bottom: 3px solid #3498db; display: inline-block; margin: 20px 0; }
+
+main {
+    max-width: 900px;
+    margin: 0 auto;
+    background: white;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+/* Estilos de Tabla */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 20px 0;
+}
+
+th, td {
+    border: 1px solid #ddd;
+    padding: 12px;
+    text-align: left;
+}
+
+th { background-color: #3498db; color: white; }
+
+/* Estilo para Figure y Figcaption solicitado */
+figure {
+    background: #fff;
+    padding: 10px;
+    border: 1px solid #e1e1e1;
+    margin: 20px 0;
+    display: block;
+}
+
+figcaption {
+    text-align: center;
+    font-style: italic;
+    color: #7f8c8d;
+    margin-top: 8px;
+}
+
+img { width: 100%; border-radius: 4px; }
+
+/* Bloque de código estilizado */
+pre {
+    background: #272822;
+    color: #f8f8f2;
+    padding: 20px;
+    border-radius: 5px;
+    overflow-x: auto;
+    font-family: 'Consolas', monospace;
+}
+
+.btn-ancla {
+    display: inline-block;
+    background: #e67e22;
+    color: white;
+    padding: 10px 15px;
+    text-decoration: none;
+    border-radius: 5px;
+    margin: 10px 0;
+}
